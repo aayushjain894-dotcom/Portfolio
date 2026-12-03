@@ -262,6 +262,43 @@ main {
   color: var(--color-text);
 }
 
+/* Projects */
+.project-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card {
+  padding: var(--space-3);
+  background-color: var(--color-surface);
+  border-left: 2px solid var(--ch-b);
+}
+
+.project-name {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-1);
+}
+
+.project-tags {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.project-card p:last-of-type {
+  margin-bottom: var(--space-1);
+}
+
+.project-card a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
 /* Skills */
 .skills-grid {
   display: grid;
