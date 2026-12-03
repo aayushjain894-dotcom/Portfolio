@@ -319,6 +319,78 @@ main {
   min-height: 44px;
 }
 
+.skills-hint {
+  font-size: 0.9375rem;
+  color: var(--color-muted);
+}
+
+.skill-has-projects {
+  display: block;
+  padding: 0;
+  align-self: start;
+}
+
+.skill-has-projects summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  list-style: none;
+}
+
+.skill-has-projects summary::-webkit-details-marker {
+  display: none;
+}
+
+.skill-has-projects summary::after {
+  content: "▾";
+  color: var(--color-accent-text);
+  transition: transform 0.15s;
+}
+
+.skill-has-projects details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+@media (hover: hover) {
+  .skill-has-projects summary:hover {
+    filter: var(--fringe-small);
+  }
+}
+
+.skill-has-projects summary:focus-visible {
+  outline: 2px solid var(--ch-b);
+  outline-offset: 2px;
+}
+
+.skill-projects {
+  margin: 0;
+  padding: 0 var(--space-3) var(--space-2);
+  list-style: none;
+  font-weight: 400;
+}
+
+.skill-projects a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+.skill-projects span {
+  display: block;
+  font-size: 0.9375rem;
+  color: var(--color-muted);
+}
+
+.project-card:target {
+  outline: 2px solid var(--color-accent-text);
+  outline-offset: 2px;
+}
+
 .skills-note {
   font-size: 0.9375rem;
   color: var(--color-muted);

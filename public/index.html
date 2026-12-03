@@ -51,19 +51,19 @@
       <h2 id="projects-title" class="glitch section-title">Projects</h2>
       <div class="section-body">
         <ul class="project-list">
-          <li class="project-card">
+          <li class="project-card" id="project-tether">
             <h3 class="project-name">Tether (Hackathon)</h3>
             <p class="project-tags">MATLAB · Data privacy</p>
             <p>A team project for scheduled autonomous rides for older adults and patients, built as a MATLAB simulation with winter-aware routing and fleet-size optimization.</p>
             <p><strong>My part:</strong> I designed and pitched the rider data-privacy model. Riders wear a smartwatch so their vitals connect to the car, and that data is deleted automatically when the ride ends.</p>
             <a href="https://github.com/aayushjain894-dotcom/tether-hackathon" target="_blank" rel="noopener noreferrer">View on GitHub</a>
           </li>
-          <li class="project-card">
+          <li class="project-card" id="project-fedora">
             <h3 class="project-name">Hardened Fedora Linux Server</h3>
             <p class="project-tags">Linux · Bash · System hardening</p>
             <p>Set up a Linux server/client environment on Fedora with a security-focused configuration (hardening and access control), and wrote Bash scripts to automate routine system tasks.</p>
           </li>
-          <li class="project-card">
+          <li class="project-card" id="project-alarm">
             <h3 class="project-name">Microcontroller Alarm System</h3>
             <p class="project-tags">C · Embedded</p>
             <p>Programmed a microcontroller in C to detect threshold breaches and trigger real-time alerts.</p>
@@ -75,10 +75,42 @@
     <section class="section" id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title" class="glitch section-title">Skills</h2>
       <div class="section-body">
+        <p class="skills-hint">Click a skill with an arrow to see the projects where I used it.</p>
         <ul class="skills-grid">
+          <li class="skill-item skill-has-projects">
+            <details>
+              <summary>Linux</summary>
+              <ul class="skill-projects">
+                <li><a href="#project-fedora">Hardened Fedora Linux Server</a><span>Fedora server/client setup with hardening and access control.</span></li>
+              </ul>
+            </details>
+          </li>
+          <li class="skill-item skill-has-projects">
+            <details>
+              <summary>Bash</summary>
+              <ul class="skill-projects">
+                <li><a href="#project-fedora">Hardened Fedora Linux Server</a><span>Bash scripts to automate routine system tasks.</span></li>
+              </ul>
+            </details>
+          </li>
+          <li class="skill-item skill-has-projects">
+            <details>
+              <summary>C</summary>
+              <ul class="skill-projects">
+                <li><a href="#project-alarm">Microcontroller Alarm System</a><span>Detects threshold breaches and triggers real-time alerts.</span></li>
+              </ul>
+            </details>
+          </li>
+          <li class="skill-item skill-has-projects">
+            <details>
+              <summary>MATLAB</summary>
+              <ul class="skill-projects">
+                <li><a href="#project-tether">Tether (Hackathon)</a><span>Simulation of autonomous rides with a privacy-first data model.</span></li>
+              </ul>
+            </details>
+          </li>
           <li class="skill-item">Java</li>
           <li class="skill-item">JavaScript</li>
-          <li class="skill-item">C</li>
           <li class="skill-item">TryHackMe Labs</li>
           <li class="skill-item">Computer Engineering Technology</li>
           <li class="skill-item">Cybersecurity & Threat Minimization</li>
