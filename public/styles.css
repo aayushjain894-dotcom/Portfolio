@@ -401,23 +401,50 @@ main {
   margin-bottom: var(--space-2);
 }
 
-.contact-list {
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.contact-list li {
-  margin-bottom: var(--space-2);
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  min-height: 44px;
+  padding: var(--space-3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-bottom: 2px solid var(--ch-b);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color 0.15s;
 }
 
-.contact-list a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-size: 1.125rem;
-  font-weight: 600;
+.contact-label {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.contact-value {
+  font-size: 0.9375rem;
+  color: var(--color-muted);
   overflow-wrap: anywhere;
+}
+
+@media (hover: hover) {
+  .contact-box:hover {
+    border-color: var(--color-accent-text);
+    filter: none;
+  }
+  .contact-box:hover .contact-label {
+    filter: var(--fringe-small);
+  }
 }
 
 /* Footer */
