@@ -13,5 +13,7 @@
   - **Hardened Fedora Linux server:** Set up a Linux server/client environment on Fedora with a security-focused configuration (hardening and access control), and wrote Bash scripts to automate routine system tasks.
   - **Microcontroller alarm system:** Programmed a microcontroller in C to detect threshold breaches and trigger real-time alerts.
 - **TryHackMe profile:** https://tryhackme.com/p/aayushjain894
+- **Career goal:** Interested in SOC, security consulting and infrastructure security.
+- **Resume:** downloadable PDF at public/assets/Aayush_Jain_Resume.pdf
 - **Contact:** Email: aayushj@my.yorku.ca | LinkedIn: https://www.linkedin.com/in/aayushjain03 | GitHub: https://github.com/aayushjain894-dotcom
 - **Vibe and feel:** make it professional by using the vibe-glitch.

@@ -238,6 +238,36 @@ main {
   animation: scan-in 320ms steps(4, end) 380ms both;
 }
 
+.hero-goal {
+  margin-top: var(--space-2);
+  font-weight: 600;
+  max-width: 38rem;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: var(--space-3);
+  padding: 0 var(--space-3);
+  border: 2px solid var(--color-accent-text);
+  color: var(--color-accent-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (hover: hover) {
+  .hero-button:hover {
+    background-color: var(--color-accent-text);
+    color: #000;
+  }
+}
+
+.hero-button:focus-visible {
+  outline: 2px solid var(--ch-b);
+  outline-offset: 3px;
+}
+
 .section {
   padding-top: var(--space-5);
   position: relative;
