@@ -2,9 +2,10 @@
 
 <!-- WORKSHOP: Answer the questions below in plain English. Replace each question with your own answer. Keep each answer short. Delete any question you cannot answer; never invent projects, skills or links. Do not ask the agent to build until you have filled this in. -->
 
-- **Who I am:** My name is Aayush Jain and I am a Second year student in Cybersecurity at York University. I have previously graduated from Seneca Polytechnic with an Advanced Diploma in Computer Engineering Technology.
+- **Who I am:** My name is Aayush Jain and I am a second-year Cybersecurity student (BSc Honours, expected 2028) at York University. I have previously graduated from Seneca Polytechnic with an Advanced Diploma in Computer Engineering Technology.
 - **Audience and goal:** My portfolio is for recruiters and potential employers for recruiting purposes. The goal of this portfolio is to showcase my skills and background that I learned over time at Seneca Polytechnic and York University.
-- **About me:** I am an enthusiastic individual with a strong interest for Cybersecurity and technology. I am a quick learner and can pick up new technologies very quickly. I am passionate about learning how we can minimize cyber threats.
+- **About me:** 4 years of escalated technical support and incident triage experience. I work across Linux, Windows and macOS, write Bash automation, and am building applied security skills through hands-on labs and projects.
+- **Experience:** Senior Technical Support Advisor, Concentrix, Dec 2021 – Oct 2025. Resolved 100+ escalated technical incidents per week; handled 2–3 concurrent requests; 90%+ customer satisfaction; promoted twice in 4 years.
 
 - **Skills:** Only skills with a project behind them are shown on the site: Linux, Bash, C and MATLAB. TryHackMe is hidden for now until the profile shows more progress. Clicking a skill shows the projects that use it. Java and JavaScript come back once I have a project for them. Working in a controlled environment on TryHackMe to know more about different roles in Cybersecurity.
 - **Projects:**
