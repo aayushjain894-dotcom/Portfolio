@@ -78,10 +78,12 @@
             <p><strong>My part:</strong> I designed and pitched the rider data-privacy model. Riders wear a smartwatch so their vitals connect to the car, and that data is deleted automatically when the ride ends.</p>
             <a href="https://github.com/aayushjain894-dotcom/tether-hackathon" target="_blank" rel="noopener noreferrer">View on GitHub</a>
           </li>
-          <li class="project-card" id="project-fedora">
-            <h3 class="project-name">Hardened Fedora Linux Server</h3>
-            <p class="project-tags">Linux · Bash · System hardening</p>
-            <p>Set up a Linux server/client environment on Fedora with a security-focused configuration (hardening and access control), and wrote Bash scripts to automate routine system tasks.</p>
+          <li class="project-card" id="project-lab">
+            <h3 class="project-name">Linux Hardening &amp; SSH Brute-Force Detection Lab <span class="project-status">In progress</span></h3>
+            <p class="project-tags">Rocky Linux · Bash · firewalld · Fail2ban · Splunk · NIST CSF</p>
+            <p>Hardening a Rocky Linux server (firewall allowing SSH only, key-only SSH, Fail2ban, SELinux) with Bash scripts, then forwarding its login logs to Splunk with an alert for SSH brute-force attempts, tested from my own Kali machine.</p>
+            <p>Each control is mapped to the NIST Cybersecurity Framework: Protect (hardening), Detect (Splunk alert), Respond (Fail2ban ban).</p>
+            <a href="https://github.com/aayushjain894-dotcom/linux-hardening-detection-lab" target="_blank" rel="noopener noreferrer">View on GitHub</a>
           </li>
           <li class="project-card" id="project-alarm">
             <h3 class="project-name">Microcontroller Alarm System</h3>
@@ -101,7 +103,7 @@
             <details>
               <summary>Linux</summary>
               <ul class="skill-projects">
-                <li><a href="#project-fedora">Hardened Fedora Linux Server</a><span>Fedora server/client setup with hardening and access control.</span></li>
+                <li><a href="#project-lab">Linux Hardening &amp; Detection Lab</a><span>Rocky Linux server hardened with firewalld, key-only SSH and SELinux.</span></li>
               </ul>
             </details>
           </li>
@@ -109,7 +111,7 @@
             <details>
               <summary>Bash</summary>
               <ul class="skill-projects">
-                <li><a href="#project-fedora">Hardened Fedora Linux Server</a><span>Bash scripts to automate routine system tasks.</span></li>
+                <li><a href="#project-lab">Linux Hardening &amp; Detection Lab</a><span>Bash scripts that automate the hardening and verify it.</span></li>
               </ul>
             </details>
           </li>

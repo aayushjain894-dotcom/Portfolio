@@ -10,7 +10,7 @@
 - **Skills:** Only skills with a project behind them are shown on the site: Linux, Bash, C and MATLAB. TryHackMe is hidden for now until the profile shows more progress. Clicking a skill shows the projects that use it. Java and JavaScript come back once I have a project for them. Working in a controlled environment on TryHackMe to know more about different roles in Cybersecurity.
 - **Projects:**
   - **Tether (hackathon):** A team project for scheduled autonomous rides for older adults and patients, built as a MATLAB simulation with winter-aware routing and fleet-size optimization. My part: I designed and pitched the rider data-privacy model. Riders wear a smartwatch so their vitals connect to the car, and that data is deleted automatically when the ride ends. Link: https://github.com/aayushjain894-dotcom/tether-hackathon
-  - **Hardened Fedora Linux server:** Set up a Linux server/client environment on Fedora with a security-focused configuration (hardening and access control), and wrote Bash scripts to automate routine system tasks.
+  - **Linux Hardening & SSH Brute-Force Detection Lab (in progress):** Rocky Linux server hardened with firewalld (SSH only), key-only SSH, Fail2ban and SELinux via Bash scripts; login logs forwarded to Splunk with a brute-force alert, tested from my own Kali; mapped to NIST CSF. Link: https://github.com/aayushjain894-dotcom/linux-hardening-detection-lab
   - **Microcontroller alarm system:** Programmed a microcontroller in C to detect threshold breaches and trigger real-time alerts.
 - **TryHackMe profile:** https://tryhackme.com/p/aayushjain894
 - **Career goal:** Interested in SOC, security consulting and infrastructure security.
